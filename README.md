@@ -1,3 +1,4 @@
+⚙️ Working Principle
 1.Potentiometer is connected to the 5V and GND pins of Arduino.
 2. The middle terminal (wiper) is connected to analog pin A0.
 3. Rotating the potentiometer changes the output voltage.
